@@ -3,12 +3,12 @@
 </p>
 
 <p align="center">
-  <strong>去冰机帮你自动跳过安卓应用的开屏广告</strong><br>
+  <strong>自动跳过开屏广告</strong><br>
   <sub>Android 8.0+ · 无联网权限 · 无需 Root · 不占用 VPN</sub>
 </p>
 
 <p align="center">
-  <a href="https://github.com/edsdes/QuBingJi/releases/download/v0.4.13/QuBingJi-v0.4.13.apk"><img src="docs/download.svg" width="246" alt="下载去冰机安卓版 APK，v0.4.13"></a>
+  <a href="https://github.com/edsdes/QuBingJi/releases/download/v0.4.13/QuBingJi-v0.4.13.apk"><img src="docs/download.svg" width="246" alt="下载去冰机 APK · v0.4.13"></a>
 </p>
 
 <p align="center">
@@ -17,58 +17,35 @@
 
 ## 安装与开启
 
-1. **安装应用**　用安卓手机[下载 APK](https://github.com/edsdes/QuBingJi/releases/download/v0.4.13/QuBingJi-v0.4.13.apk) 并打开。同签名旧版可直接覆盖升级，原有记录和设置会保留。
-2. **开启守护**　在「防护」页开启「自动跳过开屏广告」，阅读用途说明。
-3. **手动授权**　在系统无障碍设置中开启「去冰机 · 开屏跳过」。返回应用，确认页眉显示 **守护中**。
+1. [下载并安装 APK](https://github.com/edsdes/QuBingJi/releases/download/v0.4.13/QuBingJi-v0.4.13.apk)。同签名旧版可直接覆盖升级。
+2. 打开去冰机，在「防护」页开启「自动跳过开屏广告」。
+3. 在系统无障碍设置中开启「去冰机 · 开屏跳过」。回到首页，确认显示 **守护中**。
 
-> [!TIP]
-> 如果新手引导也被跳过了，在「应用规则」里点对应的应用，选 **仅明确广告**。其他应用的设置不受影响。
+## 应用规则
 
-## 按应用调整识别方式
+在「应用规则」或「处理记录」里点应用名称，单独设置识别模式。
 
-从「应用规则」或「处理记录」点应用名称即可调整。右侧开关可以临时停用，再打开时会恢复之前的模式。
-
-| 识别模式 | 处理方式 |
+| 模式 | 作用 |
 | :--- | :--- |
-| **跟随全局** | 使用防护页的设置 |
-| **标准** | 只用控件点击 |
-| **强力** | 识别图标和嵌套按钮 |
-| **仅明确广告** | 忽略普通的「跳过」 |
-| **停用** | 暂停此应用的守护 |
+| 跟随全局 | 沿用防护页设置 |
+| 标准 | 只用控件点击 |
+| 强力 | 识别图标和嵌套按钮 |
+| 仅明确广告 | 忽略普通的「跳过」 |
+| 停用 | 暂停处理该应用 |
 
-**想知道为什么没跳过？** 在该应用的规则里开启「10 分钟诊断」，正常打开目标应用，再回到去冰机查看结果。诊断只在内存里保留最近一次观察的结论，可随时清除。
+## 常见问题
 
-## 使用小贴士
-
-<details>
-<summary><strong>手机提示「受限设置」，怎么办？</strong></summary>
-
-先确认下载来源，了解[无障碍服务会读取哪些内容](PRIVACY.md)，再根据系统提示决定是否允许。不同手机的入口会有差异，可参考 [Android 受限设置说明](https://support.google.com/android/answer/12623953)。
-
-</details>
+- **误跳引导页**　把该应用设为「仅明确广告」。
+- **漏跳广告**　在该应用的规则里开启「10 分钟诊断」，重新打开目标应用，再回到去冰机查看结果。
+- **服务中断**　点页眉检查连接。经常断开时，可开启「设置 → 后台稳定模式」。
+- **受限设置**　查看 [Android 官方说明](https://support.google.com/android/answer/12623953)。
 
 <details>
-<summary><strong>权限开着，为什么偶尔没有跳过？</strong></summary>
+<summary>安装包校验</summary>
 
-点页眉的星形状态标记，检查无障碍服务是否已连接。遇到后台中断时，可按需开启「设置 → 后台稳定模式」。部分自绘广告、没有可访问按钮的界面和视频贴片可能无法处理。
+在 [v0.4.13 发布页](https://github.com/edsdes/QuBingJi/releases/tag/v0.4.13) 下载 `QuBingJi-v0.4.13.apk`。ZIP 和 TAR.GZ 仅含说明和配图。
 
-</details>
-
-<details>
-<summary><strong>在哪里看七天统计、清除记录或切换深色主题？</strong></summary>
-
-「处理记录」显示近七天的成功次数。连续两次完整检查都没再看到目标按钮，才计入成功。每日统计从 0.4.13 开始，升级前的累计次数保留。点应用名称可以单独清除该应用的记录。
-
-打开「设置 → 外观」，可选原版浅色、深色雪宫或跟随系统。冰霜过渡可以单独关闭。
-
-</details>
-
-<details>
-<summary><strong>下载哪个文件？如何核对安装包？</strong></summary>
-
-在 [v0.4.13 发布页](https://github.com/edsdes/QuBingJi/releases/tag/v0.4.13) 选择 `QuBingJi-v0.4.13.apk`。GitHub 自动生成的 ZIP 和 TAR.GZ 只含说明文件。应用源代码未公开。
-
-包名为 `cn.local.jingqi`。下载 [SHA-256 校验文件](https://github.com/edsdes/QuBingJi/releases/download/v0.4.13/SHA256.txt)，与本地安装包的摘要比对。
+包名 `cn.local.jingqi` · [SHA-256 校验文件](https://github.com/edsdes/QuBingJi/releases/download/v0.4.13/SHA256.txt)
 
 ```text
 c286dd0e904d1562d8a192f62cf66a16e07ab4edcff41a487a9351f46b196dda
@@ -78,4 +55,4 @@ c286dd0e904d1562d8a192f62cf66a16e07ab4edcff41a487a9351f46b196dda
 
 ---
 
-<sub>去冰机为独立制作的非官方应用，与原神、HoYoverse 无隶属或合作关系。可选启动封面来自[《原神》官方海报](https://www.hoyolab.com/article/45605535)。图标、头像、战斗插画与本页横幅参考[角色立绘](https://www.hoyolab.com/article/47339559)等素材，使用 AI 辅助绘制。相关角色和原画权利归各自权利人所有。</sub>
+<sub>非官方应用。素材参考《原神》[官方海报](https://www.hoyolab.com/article/45605535)与[角色立绘](https://www.hoyolab.com/article/47339559)，相关权利归原权利人所有。</sub>
