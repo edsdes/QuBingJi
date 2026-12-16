@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="52" viewBox="0 0 246 52" role="img" aria-label="下载 APK · v0.4.13">
+  <defs>
+    <linearGradient id="sky" x1="0" y1=".2" x2="1" y2=".85">
+      <stop stop-color="#102e72"/>
+      <stop offset=".53" stop-color="#1459ae"/>
+      <stop offset="1" stop-color="#087ca8"/>
+    </linearGradient>
+    <linearGradient id="rim" x2="0" y2="1">
+      <stop stop-color="#8adaff"/>
+      <stop offset="1" stop-color="#4681bf"/>
+    </linearGradient>
+  </defs>
+  <rect x=".5" y=".5" width="245" height="51" rx="13" fill="url(#sky)" stroke="url(#rim)"/>
+  <path d="M32 15v15m-6.5-6.5L32 30l6.5-6.5M22.5 30v4.5a2.5 2.5 0 0 0 2.5 2.5h14a2.5 2.5 0 0 0 2.5-2.5V30" fill="none" stroke="white" stroke-width="2.25" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="96" y="32" text-anchor="middle" fill="#fff" font-family="system-ui, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-weight="700" font-size="17">下载 APK</text>
+  <rect x="151" y="12.5" width="77" height="27" rx="8" fill="#102F64" fill-opacity=".5" stroke="#c9f1ff" stroke-opacity=".45"/>
+  <text x="189.5" y="31" text-anchor="middle" fill="#edfcff" font-family="system-ui, sans-serif" font-weight="600" font-size="14">v0.4.13</text>
+</svg>
